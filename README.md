@@ -7,9 +7,10 @@
 * **Source Code:** https://github.com/adham-eltamtawy/GHOST.github.io
 
 ## 📸 Screenshots
-<p align="center">
-  <img width="800" alt="Home Page" src="https://github.com/user-attachments/assets/013d7f94-c897-4eac-b6cd-502562ec19e4" />
-</p>
+
+The sign in page after adding reviewing button
+<img width="1340" height="614" alt="Screenshot 2026-12-14 152811" src="https://github.com/user-attachments/assets/f9eb9848-0b64-4c84-a118-2082614d3377" />
+
 
 | Feature View 1 | Feature View 2 |
 | :---: | :---: |
