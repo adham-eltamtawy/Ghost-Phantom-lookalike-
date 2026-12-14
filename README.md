@@ -39,6 +39,11 @@
 1. Click the green **Code** button at the top of this page and select **Download ZIP**.
 2. Extract the folder and open `index.html` in any web browser.
 
+## Login (For Reviewers)
+- Click the **"Reviewers"** button on the sign-in page for instant one-click access.
+- It will autorefill the input text by reviewer@gmail.com when you open the index.html page
+- Or sign in using **any `@gmail.com` address** (e.g., `reviewer@gmail.com`)—no password is required.
+
 ## Author
 * **Adham Eltamtawy** – https://github.com/adham-eltamtawy
 
